@@ -1,0 +1,24 @@
+# コンパイラ
+CXX = g++
+CXXFLAGS = -std=c++17 -Wall -Wextra -O2
+
+# 実行ファイル名
+TARGET = app
+
+# ソースファイル
+SRCS = ConsoleApp.cpp menu.cpp student.cpp student_repository.cpp
+
+# オブジェクトファイル
+OBJS = $(SRCS:.cpp=.o)
+
+# ビルドルール
+$(TARGET): $(OBJS)
+    $(CXX) $(CXXFLAGS) -o $(TARGET) $(OBJS)
+
+# 個別コンパイル
+%.o: %.cpp
+    $(CXX) $(CXXFLAGS) -c $<
+
+# 掃除
+clean:
+    rm -f $(OBJS) $(TARGET)

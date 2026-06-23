@@ -1,0 +1,21 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build output
+bin/
+obj/
+
+# Temporary files
+*.log
+*.tmp
+
+# C++ specific
+*.pdb
+*.ilk
+*.idb
+
+# OS files
+Thumbs.db
+.DS_Store
